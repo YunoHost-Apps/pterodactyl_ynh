@@ -7,7 +7,7 @@ name = "Pterodactyl"
 description.en = "Game server management panel"
 description.fr = "Panneau de gestion du serveur de jeu"
 
-version = "1.15.3~ynh1"
+version = "2.0.0~ynh1"
 
 maintainers = [ ]
 
@@ -57,8 +57,8 @@ ram.runtime = "150M"
 
     [resources.sources.main]
     in_subdir = false
-    url = "https://github.com/pterodactyl/panel/releases/download/v1.15.3/panel.tar.gz"
-    sha256 = "0d15913f352ff66c050a81487c2c4cf9790a23dba12fd64cc9d3fec4ded68935"
+    url = "https://github.com/pterodactyl/panel/releases/download/v2.0.0/panel.tar.gz"
+    sha256 = "54f265d39621602fd1135ce0498e173b4546102ec255b875102d6455c956c175"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "^panel\\.tar\\.gz$"
