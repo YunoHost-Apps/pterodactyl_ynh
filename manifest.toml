@@ -73,7 +73,18 @@ ram.runtime = "150M"
     main.url = "/"
 
     [resources.apt]
-    packages = "redis-server, mariadb-server, php8.4-gd, php8.4-mysql, php8.4-mbstring, php8.4-bcmath, php8.4-xml, php8.4-curl, php8.4-zip"
+    packages = [
+      "redis-server",
+      "mariadb-server",
+      "php8.4-gd",
+      "php8.4-mysql",
+      "php8.4-mbstring",
+      "php8.4-bcmath",
+      "php8.4-xml",
+      "php8.4-curl",
+      "php8.4-zip",
+      "php8.4-intl"
+    ]
 
     [resources.database]
     type = "mysql"
